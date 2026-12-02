@@ -20,13 +20,13 @@ Proyek aplikasi manajemen perpustakaan sederhana berbasis database **MySQL** (`d
 ## Tangkapan Layar Aplikasi
 
 ### Versi JavaScript (Node.js + Express)
-![Data Buku JS](screenshots/js-buku.png)
-![Data Peminjaman](screenshots/js-peminjaman.png)
+![Data Buku JS](js-buku.png)
+![Data Peminjaman](js-peminjaman.png)
 
 ### Versi PHP
-![Data Peminjaman PHP](screenshots/php-peminjaman.png)
-![Data Buku PHP](screenshots/php-buku.png)
+![Data Peminjaman PHP](php-peminjaman.png)
+![Data Buku PHP](php-buku.png)
 
 ### Versi Python (Flask)
-![Tampilan Flask](screenshots/flask-buku.png)
-![Data Peminjaman Flask](screenshots/flask-peminjaman.png)
+![Tampilan Flask](flask-buku.png)
+![Data Peminjaman Flask](flask-peminjaman.png)
